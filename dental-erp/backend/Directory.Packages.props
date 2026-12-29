@@ -2,6 +2,8 @@
   <!-- Central Package Management: bütün versiyalar yalnız burada -->
   <PropertyGroup><ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally></PropertyGroup>
   <ItemGroup>
+    <!-- Tranzitiv asılılıqdır (IdentityModel və s. gətirir); GHSA-jhxf-6qff-p2jg (10.0.2 zəifdir) səbəbindən Directory.Build.props onu birbaşa istinad edir -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />

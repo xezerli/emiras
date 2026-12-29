@@ -10,4 +10,9 @@
     <Deterministic>true</Deterministic>
     <RootNamespace>$(MSBuildProjectName)</RootNamespace>
   </PropertyGroup>
+  <ItemGroup>
+    <!-- Tranzitiv Microsoft.Bcl.Cryptography 10.0.2 zəifdir (GHSA-jhxf-6qff-p2jg): birbaşa istinad versiyanı Directory.Packages.props-dakı yamaqlıya qaldırır.
+         Zəiflik sahəsi yoxdursa (nuget audit təmizdirsə) bu bənd silinə bilər. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+  </ItemGroup>
 </Project>
