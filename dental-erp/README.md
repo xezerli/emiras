@@ -32,6 +32,7 @@ API_ORIGIN=http://127.0.0.1:5100 DEV_TENANT=demo pnpm --filter @dentacore/web ex
 - Developer üçün: [developer-guide](docs/guides/developer-guide.md), [ADR-lər](docs/adr/README.md)
 - Təhlükəsizlik/məxfilik: [security-and-privacy](docs/guides/security-and-privacy.md)
 - Deploy: [09-deployment](docs/09-deployment.md)
+- Texniki tapşırıq (TZ): [docs/texniki-tapshiriq.md](docs/texniki-tapshiriq.md)
 
 Töhfə: [CONTRIBUTING.md](CONTRIBUTING.md) · Zəiflik: [SECURITY.md](SECURITY.md) · Dəyişikliklər: [CHANGELOG.md](CHANGELOG.md)
 
