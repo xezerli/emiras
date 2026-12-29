@@ -230,7 +230,10 @@ public sealed class RealtimeTests(NotifyFixture f)
         using var host = f.StartHost();
         await using var client = await ListenAsync(f, host, f.Token(Perms("appointment:read@tenant"), lifetime: TimeSpan.FromSeconds(4)));
 
-        var closed = await Task.WhenAny(client.Closed, Task.Delay(TimeSpan.FromSeconds(45)));
+        // Zamanlayıcı token ilə: bağlantı bağlananda gözləməyən Task.Delay arxada işləməsin (CA2027)
+        using var timeout = new CancellationTokenSource();
+        var closed = await Task.WhenAny(client.Closed, Task.Delay(TimeSpan.FromSeconds(45), timeout.Token));
+        await timeout.CancelAsync();
 
         Assert.Same(client.Closed, closed);
     }
