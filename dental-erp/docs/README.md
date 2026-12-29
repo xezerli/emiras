@@ -16,6 +16,7 @@
 | 9 | [09-deployment](09-deployment.md) | Deploy, CI/CD, monitorinq, backup |
 | 10 | [10-documentation](10-documentation.md) | Bu mərhələnin hesabatı |
 | — | [texniki-tapshiriq](texniki-tapshiriq.md) | **Texniki tapşırıq (TZ)**: hazırlanmış hissənin tələbləri, qəbul meyarları, qurulmayanlar |
+| — | [prompts/koroglu-dent-birlesdirme](prompts/koroglu-dent-birlesdirme.md) | Koroğlu Dent ilə birləşdirmə üçün prompt (TZ əsasında) |
 
 ## Bələdçilər
 
