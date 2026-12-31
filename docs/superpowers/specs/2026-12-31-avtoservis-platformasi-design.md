@@ -1,6 +1,6 @@
 # Avtoservis idarəetmə platforması — dizayn sənədi
 
-Tarix: 2026-12-31. Vəziyyət: **təsdiq gözləyir**.
+Tarix: 2026-12-31. Vəziyyət: **təsdiq edildi** (2026-12-31).
 
 ## 1. Məqsəd
 
